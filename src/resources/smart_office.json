@@ -1,0 +1,7 @@
+{
+  "imageName": "smart-office",
+  "name": "Smart Office",
+  "version": "0.0.1",
+  "description": "A simulated smart office with various functionalities for the Opaca-LLM tests.",
+  "provider": "Robert Strehlow"
+}

@@ -1,0 +1,30 @@
+{
+  "imageName": "warehouse",
+  "name": "Logistics Warehouse",
+  "version": "0.0.1",
+  "description": "A simulated warehouse for the Opaca-LLM tests.",
+  "provider": "Robert Strehlow",
+
+  "definitions": {
+    "Order": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Order",
+      "type": "object",
+      "properties": {
+        "id": {
+          "description": "The unique id of the order.",
+          "type": "string"
+        },
+        "item": {
+          "description": "The name of the order item.",
+          "type": "string"
+        },
+        "amount": {
+          "description": "The amount of items on this order.",
+          "type": "integer"
+        }
+      },
+      "required": ["id", "item"]
+    }
+  }
+}

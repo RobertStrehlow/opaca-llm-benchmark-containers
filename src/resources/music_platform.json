@@ -1,0 +1,7 @@
+{
+  "imageName": "music-platform",
+  "name": "Music Platform",
+  "version": "0.0.1",
+  "description": "A simulated music platform to test the OPACA-LLM",
+  "provider": "Robert Strehlow"
+}
